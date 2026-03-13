@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fetching Dog Data with JavaScript</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Dog API Explorer</h1>
+    <p>Fetch dog breeds, breed details, facts, and groups from the Dog API.</p>
+  </header>
+
+  <main class="layout">
+    <section class="card">
+      <h2>Dog Breeds</h2>
+      <button id="loadBreedsBtn">Load Breeds</button>
+      <p id="statusMessage"></p>
+      <ul id="breedList"></ul>
+    </section>
+
+    <section class="card">
+      <h2>Breed Details</h2>
+      <div id="breedDetails">
+        <p>Select a breed to view its details.</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Random Dog Facts</h2>
+      <button id="loadFactsBtn">Load Facts</button>
+      <ul id="factsList"></ul>
+    </section>
+
+    <section class="card">
+      <h2>Dog Groups</h2>
+      <button id="loadGroupsBtn">Load Groups</button>
+      <ul id="groupsList"></ul>
+    </section>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

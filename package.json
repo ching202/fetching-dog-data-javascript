@@ -1,0 +1,13 @@
+{
+  "name": "fetching-dog-data-javascript",
+  "version": "1.0.0",
+  "description": "Fetch dog data from Dog API using JavaScript",
+  "scripts": {
+    "test": "jest"
+  },
+  "author": "Kyle Kitching",
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
